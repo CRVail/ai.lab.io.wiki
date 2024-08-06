@@ -22,5 +22,17 @@
 
 
 ## AIFramework_Bot
+### Code
+![code](https://github.com/user-attachments/assets/ab7df948-9e9b-4d01-917f-6a6b64f6c2cb)
+
+### Breakdown Summary
+![1](https://github.com/user-attachments/assets/a853c1f6-3338-426a-b8ce-bbf722e0a51c) <br />
+![2](https://github.com/user-attachments/assets/81a9cd61-44c6-4564-9e43-b09052fc0aba) <br />
+![3](https://github.com/user-attachments/assets/fc4bb0d5-9f7e-40db-b752-7016fad168d4) <br />
+![4](https://github.com/user-attachments/assets/f86e27a3-39e8-4318-b345-343b533e3c3c) <br />
+![5](https://github.com/user-attachments/assets/f883849d-9dae-4b35-89cf-5333c438d894) <br />
+![6](https://github.com/user-attachments/assets/c06b2a3e-6cf8-4561-88ed-97f9d87e80ec) <br />
+![7](https://github.com/user-attachments/assets/ca46b05d-da16-4721-9ee0-34f7ee705a00) <br />
+![8](https://github.com/user-attachments/assets/3ccaebc1-8a80-47c6-99e5-56f85be8259a) <br />
 
 
