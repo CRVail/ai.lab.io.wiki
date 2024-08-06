@@ -19,7 +19,9 @@ _The example above would indicate that whole number patterns should render a 0 a
 <br /><br />
 
 ### TextClassification_Long
-Similar to the ClassificationByArrayDataset_Long Model Type, the TextClassification_Long model type uses pattern recognition to label blocks of text. 
+Similar to the ClassificationByArrayDataset_Long Model Type, the TextClassification_Long Model Type uses pattern recognition to label blocks of text. However, the patterns are not necessarily as sequential as they would be when using the ClassificationByArrayDataset_Long Model Type. The TextClassification_Long Model Type can be used to identify and label words, phrases, sentences, etc.
+
+
 
 ### AIFramework_Bot
 
