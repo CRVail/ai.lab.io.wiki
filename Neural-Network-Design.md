@@ -1,6 +1,7 @@
 
 ## Basic Neural Network
 
+### Code
 
     `def __init__(self, input_size, hidden_size, num_classes):`
         `super(NeuralNetwork, self).__init__()`
@@ -18,7 +19,7 @@
         `return out`
 
 
-### Breakdown
+### Breakdown Summary
 ![Defs](https://github.com/user-attachments/assets/48a3b428-b785-4428-a229-be62556f9898) <br />
 
 ![0](https://github.com/user-attachments/assets/11a6cf1f-09ce-4e34-8cc1-6ac657cb971e) <br />
